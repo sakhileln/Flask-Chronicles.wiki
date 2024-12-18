@@ -1,6 +1,4 @@
 # Welcome to the Flask-Chronicles wiki!
-
-# Simple Flask Blog ⚗️
 This is a simple blog built with Flask. It allows you to create, edit, and view posts, showcasing basic web development concepts like routing, templates, and forms. This project serves as an easy-to-follow example of a lightweight blog app, perfect for learning or personal projects.
 
 ## Requirements
